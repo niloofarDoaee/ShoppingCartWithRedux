@@ -12,7 +12,7 @@ createRoot(document.getElementById('root')).render(
 
   <StrictMode>
 
-    <BrowserRouter>
+    <BrowserRouter  basename='/ShoppingCartWithRedux'>
      <Provider  store={store}>
       <App />
     </Provider>
